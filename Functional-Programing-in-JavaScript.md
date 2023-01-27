@@ -1,3 +1,3 @@
-# Functions are first call objects
-# Declarative
+## Functions are first call objects
+## Declarative
 
