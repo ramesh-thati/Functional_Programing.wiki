@@ -2,4 +2,5 @@
 ## Declarative
 ## Pure and Impure functions
 ## Immutability
+## Composition
 
