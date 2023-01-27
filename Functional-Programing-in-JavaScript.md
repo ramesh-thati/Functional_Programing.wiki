@@ -1,4 +1,16 @@
-## Functions are first call objects
+## First Class Functions
+### Can be passed as arguments
+`function sayHello(){
+console.log("My name is")};
+
+function mainFun(argFun, name){
+console.log(argFun(), name)
+};
+
+mainFun(sayHello, "Ramesh Thati");
+`
+* Can be returned by another function
+* Can be assigned as a value to variable, object/array
 ## Declarative
 ## Pure and Impure functions
 ## Immutability
