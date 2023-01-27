@@ -3,4 +3,5 @@
 ## Pure and Impure functions
 ## Immutability
 ## Composition
+## Currying functions
 
