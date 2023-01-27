@@ -10,6 +10,7 @@ console.log(argFun(), name)
 mainFun(sayHello, "Ramesh Thati");
 `
 * Can be returned by another function
+`function mainFun(){return sayHello()}`
 * Can be assigned as a value to variable, object/array
 ## Declarative
 ## Pure and Impure functions
