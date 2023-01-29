@@ -15,13 +15,13 @@ getMyAge(age) //Returns: I'm 20 years old.
 
 ### Second version:
 
-`
+```
 function getMyAge(age) {
   return `I'm ${age} years old.`
 }
 
 getMyAge(19) //Returns: I'm 19 years old.
 getMyAge(20) //Returns: I'm 20 years old.
-`
+```
 
 In the first version, the function is looking for a variable outside of your scope, changing the world in some way. In this case, the output, the ideal is only returning the value, and if we call the function, with the same argument(even there’s no argument), we get a different value. In a pure function, this is not happening because it only depends on its inputs and arguments.
