@@ -1,7 +1,7 @@
 A pure function is a function that for an input returns the same output without modifying anything out of its scope. Have a look at the examples below:
 
 ### First version:
-`
+```
 let age = 19
 
 function getMyAge() {
@@ -11,7 +11,7 @@ function getMyAge() {
 getMyAge(age) //Returns: I'm 19 years old.
 age = 20
 getMyAge(age) //Returns: I'm 20 years old.
-`
+```
 
 ### Second version:
 
